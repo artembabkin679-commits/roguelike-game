@@ -1,0 +1,36 @@
+<!Doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<title>Пошаговый Рогалик</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h2>(WASD перемещение, Space атака)</h2>
+<div class="wrap">
+<div>
+<div class="field"></div>
+</div>
+<div class="ui">
+<div class="info">
+<div><b>Герой</b></div>
+<div class="small">HP: <span id="hero-hp"></span> / <span id="hero-maxhp"></span></div>
+<div class="small">Атака: <span id="hero-attack"></span></div>
+<div style="margin-top:8px"><button id="newmap" class="btn">Новая карта</button></div>
+<div class="legend">
+<div class="item"><img src="tile-W.png" width="20"> стена</div>
+<div class="item"><img src="tile-.png" width="20"> пол</div>
+<div class="item"><img src="tile-P.png" width="20"> герой</div>
+<div class="item"><img src="tile-E.png" width="20"> враг</div>
+<div class="item"><img src="tile-HP.png" width="20"> зелье</div>
+<div class="item"><img src="tile-SW.png" width="20"> меч</div>
+</div>
+</div>
+<div style="margin-top:8px" class="small">Кратко: WASD — ход, Space — атака по всем соседним врагам. Враги двигаются и атакуют, если рядом.</div>
+</div>
+</div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

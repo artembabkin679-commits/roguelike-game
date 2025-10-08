@@ -1,0 +1,79 @@
+:root{
+    --tile-size:28px
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#444;
+    color:#eee; 
+    margin:12px
+}
+.wrap{
+    display:flex;
+    gap:12px
+}
+.ui{
+    width:260px
+}
+.field{
+    width:calc(var(--tile-size) * 40); 
+    background:#666; 
+    display:grid; 
+    grid-template-columns:repeat(40,var(--tile-size)); 
+    grid-auto-rows:var(--tile-size); 
+    border:6px solid #333
+}
+.tile{
+    box-sizing:border-box; 
+    width:var(--tile-size); 
+    height:var(--tile-size); 
+    position:relative;
+}
+.tile .img{
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center
+}
+.tile .health{
+    position:absolute;
+    left:2px;
+    right:2px;
+    bottom:2px;
+    height:4px;
+    background:limegreen;
+    border-radius:2px
+}
+.info{
+    background:#222;
+    padding:10px;
+    border-radius:6px
+}
+.legend{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:8px
+}
+.legend .item{
+    display:flex;
+    align-items:center;
+    gap:6px
+}
+.btn{
+    display:inline-block;
+    padding:6px 8px;
+    background:#2b2b2b;
+    border-radius:5px;
+    margin-top:8px;
+    cursor:pointer}
+.small{
+    font-size:13px;
+    color:#ccc
+}
+/* базовые значки откатываются, если изображения отсутствуют */
+.wall{
+    background:#333
+}
+.floor{
+    background:#777
+}
